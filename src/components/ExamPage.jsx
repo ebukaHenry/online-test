@@ -36,7 +36,7 @@ function ExamPage() {
   
   const questions = [
     { id: 1, question: "This exam software was developed by?", options: ["Starboy", "Henrray", "Ebuka", "Juliet"], correct: "Ebuka" },
-    { id: 2, question: "The developer is a native of?", options: ["Imo", "Calabar", "Lagos", "Imo"], correct: "Imo" },
+    { id: 2, question: "The developer is a native of?", options: ["Imo", "Calabar", "Lagos", "Anambra"], correct: "Imo" },
     { id: 3, question: "How many languages does the developer speak?", options: ["4", "1", "2", "0"], correct: "4" },
     { id: 4, question: "What's his favorite food?", options: ["Jollof", "Fufu", "Bread", "Chicken"], correct: "Jollof" },
     { id: 5, question: "What's his favorite sport?", options: ["Tennis", "Basketball", "MMA", "Football"], correct: "Football" },
